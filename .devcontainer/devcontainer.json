@@ -1,0 +1,11 @@
+{
+  "name": "ghw-open-source-adventure",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "postCreateCommand": "pip install pytest",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python", "GitHub.copilot", "GitHub.copilot-chat"],
+      "settings": { "python.testing.pytestEnabled": true, "python.testing.pytestArgs": ["tests"] }
+    }
+  }
+}
